@@ -87,4 +87,4 @@ Right now I'm building **Tactical Outpost**, a first-person tactical shooter in 
 
 ## Philosophy
 
-<img src="./assets/quote.svg" width="100%" alt="Bravery is the key to success. My Dad"/>
+<img src="./assets/quote.svg" width="100%" alt="Bravery is the key to success. Papa"/>
