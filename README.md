@@ -1,13 +1,6 @@
-<img src="./assets/banner.svg" width="100%" alt="Zhan. Game Mechanics, AI Engineering, Web Apps"/>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=7AA2F7&vCenter=true&width=600&height=40&lines=Building+game+mechanics+in+Unity+%26+Godot;Teaching+NPCs+to+patrol%2C+chase+and+flee;Shipping+accessible+web+apps;Student+%40+ITS+Surabaya"/>
-  <img alt="Building game mechanics in Unity and Godot. Teaching NPCs to patrol, chase and flee. Shipping accessible web apps. Student at ITS Surabaya." src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&pause=1400&color=3D59A1&vCenter=true&width=600&height=40&lines=Building+game+mechanics+in+Unity+%26+Godot;Teaching+NPCs+to+patrol%2C+chase+and+flee;Shipping+accessible+web+apps;Student+%40+ITS+Surabaya"/>
-</picture>
-
-<a href="https://apasijannn.github.io/Portfolio/"><img src="./assets/buttons/portfolio.svg" height="44" alt="Portfolio"/></a>
-<a href="https://zhan01.itch.io/"><img src="./assets/buttons/itchio.svg" height="44" alt="itch.io"/></a>
-<a href="https://www.linkedin.com/in/ghazanfar-latief-286a89340"><img src="./assets/buttons/linkedin.svg" height="44" alt="LinkedIn"/></a>
+<p><picture><source media="(max-width: 630px)" srcset="./assets/banner-small.webp"/><img src="./assets/banner.webp" width="100%" alt="Zhan. Game Mechanics, AI Engineering, Web Apps"/></picture><br/>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./assets/intro-dark.svg"/><img src="./assets/intro-light.svg" width="445" alt="Building game mechanics in Unity and Godot. Teaching NPCs to patrol, chase and flee. Shipping accessible web apps. Student at ITS Surabaya."/></picture><br/>
+<a href="https://apasijannn.github.io/Portfolio/"><img src="./assets/buttons/portfolio.svg" alt="" width="26" align="center"/>&nbsp;<strong>Portfolio</strong></a> &nbsp;&nbsp; <a href="https://zhan01.itch.io/"><img src="./assets/buttons/itchio.svg" alt="" width="26" align="center"/>&nbsp;itch.io</a> &nbsp;&nbsp; <a href="https://www.linkedin.com/in/ghazanfar-latief-286a89340"><img src="./assets/buttons/linkedin.svg" alt="" width="26" align="center"/>&nbsp;LinkedIn</a></p>
 
 ## About
 
@@ -19,52 +12,53 @@ Right now I'm building **Tactical Outpost**, a first-person tactical shooter in 
 
 ## Projects
 
-**Game Mechanics**
+<h3><img src="./assets/markers/0.svg" alt="" align="center"/> Game Mechanics</h3>
 
-<a href="https://zhan01.itch.io/waterways"><img src="./assets/cards/waterways.svg" width="49%" alt="Waterways: isometric puzzle-strategy game in Godot 4.6, playable on itch.io"/></a>
-<a href="https://github.com/Apasijannn/Mini-Project-TacticalOutpost-Game"><img src="./assets/cards/tactical-outpost.svg" width="49%" alt="Tactical Outpost: first-person tactical shooter in Unity and C#"/></a>
+<p align="center"><a href="https://zhan01.itch.io/waterways"><picture><source media="(max-width: 490px), (min-width: 698px) and (max-width: 1278px)" srcset="./assets/cards/waterways-small.svg"/><img src="./assets/cards/waterways.svg" alt="Waterways: isometric puzzle-strategy game in Godot 4.6, playable on itch.io"/></picture></a> &nbsp;&nbsp; <a href="https://github.com/Apasijannn/Mini-Project-TacticalOutpost-Game"><picture><source media="(max-width: 490px), (min-width: 698px) and (max-width: 1278px)" srcset="./assets/cards/tactical-outpost-small.svg"/><img src="./assets/cards/tactical-outpost.svg" alt="Tactical Outpost: first-person tactical shooter in Unity and C#"/></picture></a></p>
 
-**AI Engineering**
+<p align="center"><a href="https://zhan01.itch.io/bits-bonds"><picture><source media="(max-width: 697px), (min-width: 768px) and (max-width: 1010px)" srcset="./assets/cards/bits-n-bonds-small.svg"/><img src="./assets/cards/bits-n-bonds.svg" alt="Bits &amp; Bonds: take everyday objects apart to discover 18 chemical elements in this Unity puzzle game. Play on itch.io."/></picture></a></p>
 
-<img src="./assets/cards/medi-ai.svg" width="49%" alt="Medi AI: Indonesian medical question answering with retrieval-augmented generation"/>
-<a href="https://github.com/Apasijannn/5054241036_Muhammad-Dayyan-Ghazanfar-Latief_ObjectClassification"><img src="./assets/cards/object-classification.svg" width="49%" alt="Object Classification: clothing classifier with HOG features and SVM"/></a>
+<h3><img src="./assets/markers/1.svg" alt="" align="center"/> AI Engineering</h3>
 
-**Web Apps**
+<p align="center"><picture><source media="(max-width: 490px), (min-width: 698px) and (max-width: 1278px)" srcset="./assets/cards/medi-ai-small.svg"/><img src="./assets/cards/medi-ai.svg" alt="Medi AI: Indonesian medical question answering with retrieval-augmented generation"/></picture> &nbsp;&nbsp; <a href="https://github.com/Apasijannn/5054241036_Muhammad-Dayyan-Ghazanfar-Latief_ObjectClassification"><picture><source media="(max-width: 490px), (min-width: 698px) and (max-width: 1278px)" srcset="./assets/cards/object-classification-small.svg"/><img src="./assets/cards/object-classification.svg" alt="Object Classification: clothing classifier with HOG features and SVM"/></picture></a></p>
 
-<a href="https://apasijannn.github.io/DOMUS-Domestic-Motoric-User-Simplified/"><img src="./assets/cards/domus.svg" width="49%" alt="DOMUS: switch-scanning smart-home dashboard, live demo"/></a>
-<a href="https://github.com/Apasijannn/PWEB-Final-Project"><img src="./assets/cards/pat-pat-cafe.svg" width="49%" alt="Pat-Pat Cafe: cafe ordering and point-of-sale system in PHP and MySQL"/></a>
+<h3><img src="./assets/markers/2.svg" alt="" align="center"/> Web Apps</h3>
+
+<p align="center"><a href="https://apasijannn.github.io/DOMUS-Domestic-Motoric-User-Simplified/"><picture><source media="(max-width: 490px), (min-width: 698px) and (max-width: 1278px)" srcset="./assets/cards/domus-small.svg"/><img src="./assets/cards/domus.svg" alt="DOMUS: switch-scanning smart-home dashboard, live demo"/></picture></a> &nbsp;&nbsp; <a href="https://github.com/Apasijannn/PWEB-Final-Project"><picture><source media="(max-width: 490px), (min-width: 698px) and (max-width: 1278px)" srcset="./assets/cards/pat-pat-cafe-small.svg"/><img src="./assets/cards/pat-pat-cafe.svg" alt="Pat-Pat Cafe: cafe ordering and point-of-sale system in PHP and MySQL"/></picture></a></p>
 
 ## Toolbox
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=unity,cs,godot,python,html,css,js,php,mysql,bootstrap,git,github,vscode,figma&theme=dark" alt="Unity, C#, Godot, Python, HTML, CSS, JavaScript, PHP, MySQL, Bootstrap, Git, GitHub, VS Code, Figma"/>
-</p>
-
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48" alt="NumPy"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48" alt="Pandas"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matplotlib/matplotlib-original.svg" height="48" alt="Matplotlib"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/scikitlearn/scikitlearn-original.svg" height="48" alt="scikit-learn"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opencv/opencv-original.svg" height="48" alt="OpenCV"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" height="48" alt="PyTorch"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/tensorflow/tensorflow-original.svg" height="48" alt="TensorFlow"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/huggingface/huggingface-original.svg" height="48" alt="Hugging Face"/>
-  &nbsp;&nbsp;
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter"/>
+<img width="54" src="./assets/tools/unity.svg" alt="Unity"/>
+<img width="54" src="./assets/tools/csharp.svg" alt="C#"/>
+<img width="54" src="./assets/tools/godot.svg" alt="Godot"/>
+<img width="54" src="./assets/tools/python.svg" alt="Python"/>
+<img width="54" src="./assets/tools/html.svg" alt="HTML"/>
+<img width="54" src="./assets/tools/css.svg" alt="CSS"/>
+<img width="54" src="./assets/tools/javascript.svg" alt="JavaScript"/>
+<img width="54" src="./assets/tools/php.svg" alt="PHP"/>
+<img width="54" src="./assets/tools/mysql.svg" alt="MySQL"/>
+<img width="54" src="./assets/tools/bootstrap.svg" alt="Bootstrap"/>
+<img width="54" src="./assets/tools/git.svg" alt="Git"/>
+<img width="54" src="./assets/tools/github.svg" alt="GitHub"/>
+<img width="54" src="./assets/tools/vs-code.svg" alt="VS Code"/>
+<img width="54" src="./assets/tools/figma.svg" alt="Figma"/>
+<img width="54" src="./assets/tools/numpy.svg" alt="NumPy"/>
+<img width="54" src="./assets/tools/pandas.svg" alt="Pandas"/>
+<img width="54" src="./assets/tools/matplotlib.svg" alt="Matplotlib"/>
+<img width="54" src="./assets/tools/scikit-learn.svg" alt="scikit-learn"/>
+<img width="54" src="./assets/tools/opencv.svg" alt="OpenCV"/>
+<img width="54" src="./assets/tools/pytorch.svg" alt="PyTorch"/>
+<img width="54" src="./assets/tools/tensorflow.svg" alt="TensorFlow"/>
+<img width="54" src="./assets/tools/hugging-face.svg" alt="Hugging Face"/>
+<img width="54" src="./assets/tools/jupyter.svg" alt="Jupyter"/>
 </p>
 
 ## Activity
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Apasijannn&bg_color=1a1b26&color=a9b1d6&title_color=c0caf5&line=7aa2f7&point=bb9af7&area=true&area_color=7aa2f7&hide_border=true&radius=14"/>
-  <img alt="Contribution activity graph for the last 31 days" src="https://github-readme-activity-graph.vercel.app/graph?username=Apasijannn&bg_color=f5f6fa&color=565f89&title_color=1a1b26&line=3d59a1&point=7aa2f7&area=true&area_color=7aa2f7&hide_border=true&radius=14" width="100%"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Apasijannn&hide_border=true&hide_title=true&area=true&radius=12&bg_color=161721&color=c6c4cf&line=e9b994&point=fa8990&area_color=d89972"/>
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Apasijannn&hide_border=true&hide_title=true&area=true&radius=12&bg_color=f7f5f3&color=51484b&line=9c4f37&point=944758&area_color=e7a186" width="100%" alt="Contribution activity graph for the last 31 days"/>
 </picture>
 
 <details>
@@ -73,7 +67,7 @@ Right now I'm building **Tactical Outpost**, a first-person tactical shooter in 
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=Apasijannn&theme=tokyonight&hide_border=true&border_radius=14&background=1a1b26"/>
-  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Apasijannn&hide_border=true&border_radius=14&ring=3d59a1&fire=f7768e&currStreakLabel=3d59a1&currStreakNum=1a1b26&sideNums=1a1b26&sideLabels=3d59a1&dates=565f89&stroke=d5d6db&background=f5f6fa" height="165"/>
+  <img alt="GitHub contribution streak" src="https://streak-stats.demolab.com?user=Apasijannn&hide_border=true&border_radius=14&ring=3d59a1&fire=f7768e&currStreakLabel=3d59a1&currStreakNum=1a1b26&sideNums=1a1b26&sideLabels=3d59a1&dates=565f89&stroke=d5d6db&background=f5f6fa" width="420"/>
 </picture>
 
 </details>
@@ -87,4 +81,4 @@ Right now I'm building **Tactical Outpost**, a first-person tactical shooter in 
 
 ## Philosophy
 
-<img src="./assets/quote.svg" width="100%" alt="Bravery is the key to success. Papa"/>
+<picture><source media="(max-width: 630px)" srcset="./assets/quote-small.svg"/><img src="./assets/quote.svg" width="100%" alt="Bravery is the key to success. Papa"/></picture>
